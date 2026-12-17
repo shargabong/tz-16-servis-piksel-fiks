@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Цены на ремонт смартфонов · Пиксель Фикс</title>
+<meta name="description" content="Прайс на замену экрана, батареи, разъёма зарядки и восстановление после воды для 12 моделей Apple, Samsung и Xiaomi. Поиск по модели и фильтр по бренду.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Цены на ремонт смартфонов · Пиксель Фикс">
+<meta property="og:description" content="Прайс на замену экрана, батареи, разъёма зарядки и восстановление после воды для 12 моделей Apple, Samsung и Xiaomi. Поиск по модели и фильтр по бренду.">
+<meta property="og:image" content="https://tz-16-servis-piksel-fiks.vercel.app/assets/og-pixelfix.jpg">
+<meta property="og:url" content="https://tz-16-servis-piksel-fiks.vercel.app/prices.html">
+<meta name="theme-color" content="#0B7BD8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ML0HECCVN5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ML0HECCVN5');
+</script>
+<script src="js/analytics.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">Пиксель<span>Фикс</span></a>
+    <nav class="main-nav" aria-label="Основная навигация"><ul><li><a href="index.html">Главная</a></li><li><a href="prices.html" aria-current="page">Цены</a></li><li><a href="status.html">Статус ремонта</a></li><li><a href="courier.html">Курьер</a></li><li><a href="battery-tips.html">Советы по батарее</a></li><li><a href="contacts.html">Контакты</a></li></ul></nav>
+    <a class="header-phone" href="tel:+79006161616" data-event="contact_click" data-contact-type="phone" data-page-section="header">+7 (900) 616-16-16</a>
+  </div>
+</header>
+<section class="tight">
+  <div class="wrap">
+    <h1>Цены на ремонт</h1>
+    <p class="lead">Выберите бренд или начните вводить модель. Цены действуют по акции «Замена батареи −30 %» до 30 ноября 2026 года. Диагностика бесплатная.</p>
+    <div class="grid-2">
+      <label>Бренд
+        <select id="brand-filter">
+          <option value="all">Все бренды</option>
+          <option value="Apple">Apple</option>
+          <option value="Samsung">Samsung</option>
+          <option value="Xiaomi">Xiaomi</option>
+        </select>
+      </label>
+      <label>Поиск по модели
+        <input id="model-search" type="search" placeholder="Например, redmi" autocomplete="off" data-results="0">
+      </label>
+    </div>
+    <p id="result-count" class="result-count">Загружаем прайс…</p>
+    <div class="card" style="padding:0;overflow:hidden">
+      <table>
+        <thead><tr><th>Модель</th><th colspan="2">Ремонт и цена</th></tr></thead>
+        <tbody id="price-rows"><tr><td colspan="3">Загружаем данные…</td></tr></tbody>
+      </table>
+    </div>
+    <p class="note" style="margin-top:14px">У каждой позиции указано, что ставим: оригинал или совместимая деталь. Итоговую цену инженер подтверждает после диагностики.</p>
+    <div class="actions">
+      <a class="btn" href="contacts.html" data-event="cta_click" data-button-name="prices_lead" data-page-section="prices">Оставить заявку</a>
+      <a class="btn secondary" href="courier.html" data-event="cta_click" data-button-name="prices_courier" data-page-section="prices">Вызвать курьера</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="footer-title">ООО «Пиксель Фикс»</div>
+      <p>Ремонт смартфонов, планшетов и ноутбуков с 2021 года. Две точки приёма, мастерская на шесть инженеров.<br>
+      614 118, г. Новоозёрск, пр. Связистов, д. 16<br>
+      <a href="tel:+79006161616" data-event="contact_click" data-contact-type="phone" data-page-section="footer">+7 (900) 616-16-16</a><br>
+      <a href="mailto:repair@pixelfix.example" data-event="contact_click" data-contact-type="email" data-page-section="footer">repair@pixelfix.example</a></p>
+    </div>
+    <div>
+      <div class="footer-title">Страницы</div>
+      <ul>
+        <li><a href="prices.html">Цены на ремонт</a></li>
+        <li><a href="status.html">Статус ремонта</a></li>
+        <li><a href="courier.html">Вызов курьера</a></li>
+        <li><a href="privacy.html">Политика конфиденциальности</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-title">Мы в соцсетях</div>
+      <div class="social">
+        <a href="https://t.me/pixelfix_example" target="_blank" rel="noopener" aria-label="Telegram" data-event="social_click" data-network="telegram" data-page-section="footer">TG</a>
+        <a href="https://vk.com/pixelfix_example" target="_blank" rel="noopener" aria-label="ВКонтакте" data-event="social_click" data-network="vk" data-page-section="footer">VK</a>
+        <a href="https://youtube.com/@pixelfix_example" target="_blank" rel="noopener" aria-label="YouTube" data-event="social_click" data-network="youtube" data-page-section="footer">YT</a>
+      </div>
+      <p style="margin-top:12px">Гарантия на работы и детали 6 месяцев.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

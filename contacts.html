@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заявка на ремонт и контакты · Пиксель Фикс</title>
+<meta name="description" content="Оставьте заявку на ремонт смартфона: модель, неисправность, способ доставки. Телефон, e-mail, Telegram и WhatsApp сервисного центра.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Заявка на ремонт и контакты · Пиксель Фикс">
+<meta property="og:description" content="Оставьте заявку на ремонт смартфона: модель, неисправность, способ доставки. Телефон, e-mail, Telegram и WhatsApp сервисного центра.">
+<meta property="og:image" content="https://tz-16-servis-piksel-fiks.vercel.app/assets/og-pixelfix.jpg">
+<meta property="og:url" content="https://tz-16-servis-piksel-fiks.vercel.app/contacts.html">
+<meta name="theme-color" content="#0B7BD8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ML0HECCVN5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ML0HECCVN5');
+</script>
+<script src="js/analytics.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">Пиксель<span>Фикс</span></a>
+    <nav class="main-nav" aria-label="Основная навигация"><ul><li><a href="index.html">Главная</a></li><li><a href="prices.html">Цены</a></li><li><a href="status.html">Статус ремонта</a></li><li><a href="courier.html">Курьер</a></li><li><a href="battery-tips.html">Советы по батарее</a></li><li><a href="contacts.html" aria-current="page">Контакты</a></li></ul></nav>
+    <a class="header-phone" href="tel:+79006161616" data-event="contact_click" data-contact-type="phone" data-page-section="header">+7 (900) 616-16-16</a>
+  </div>
+</header>
+<section class="tight">
+  <div class="wrap">
+    <h1>Заявка на ремонт</h1>
+    <p class="lead">Опишите модель и неисправность. Менеджер перезвонит в течение 15 минут в рабочее время и назовёт точную цену.</p>
+    <div class="grid-2">
+      <form id="lead-form" class="card" novalidate>
+        <label>Модель устройства
+          <input id="lead-model" name="device_model" placeholder="Например, Redmi Note 12" required maxlength="60" list="model-list" autocomplete="off">
+          <datalist id="model-list"></datalist>
+        </label>
+        <label>Что случилось
+          <select id="lead-issue" name="issue" required>
+            <option value="">Выберите неисправность</option>
+            <option value="screen">Разбит экран</option>
+            <option value="battery">Быстро садится батарея</option>
+            <option value="charging">Не заряжается</option>
+            <option value="water">Попал в воду</option>
+            <option value="other">Другое</option>
+          </select>
+        </label>
+        <label>Как доставить
+          <select name="delivery" required>
+            <option value="dropoff">Привезу в пункт приёма</option>
+            <option value="courier">Нужен курьер</option>
+          </select>
+        </label>
+        <label>Как к вам обращаться
+          <input name="name" placeholder="Имя" required minlength="2" maxlength="60" autocomplete="name">
+        </label>
+        <label>Телефон
+          <input name="phone" type="tel" placeholder="+7 900 000-00-00" required pattern="^\+7[0-9]{10}$" maxlength="12" autocomplete="tel">
+          <span class="note">Формат: +7 и 10 цифр, например +79006161616.</span>
+        </label>
+        <label>E-mail, необязательно
+          <input name="email" type="email" placeholder="you@example.com" maxlength="60" autocomplete="email">
+        </label>
+        <input type="hidden" name="request_id" id="request_id">
+        <input type="hidden" name="utm_source" id="utm_source">
+        <input type="hidden" name="utm_medium" id="utm_medium">
+        <input type="hidden" name="utm_campaign" id="utm_campaign">
+        <input type="hidden" name="utm_content" id="utm_content">
+        <label class="checkbox"><input type="checkbox" name="consent" value="yes" required>
+          <span>Согласен на обработку персональных данных по <a href="privacy.html">политике конфиденциальности</a></span>
+        </label>
+        <button class="btn" type="submit" id="lead-submit">Отправить заявку</button>
+        <p id="form-status" class="note" role="status"></p>
+      </form>
+      <div>
+        <div class="card">
+          <h3>Связаться напрямую</h3>
+          <p><a href="tel:+79006161616" data-event="contact_click" data-contact-type="phone" data-page-section="contacts">+7 (900) 616-16-16</a><br>
+          <a href="mailto:repair@pixelfix.example" data-event="contact_click" data-contact-type="email" data-page-section="contacts">repair@pixelfix.example</a></p>
+          <p class="note">614 118, г. Новоозёрск, пр. Связистов, д. 16. Вторая точка приёма: ул. Заводская, 4.</p>
+          <div class="actions">
+            <a class="btn secondary" href="https://t.me/pixelfix_example" target="_blank" rel="noopener" data-event="messenger_click" data-messenger="telegram" data-page-section="contacts">Написать в Telegram</a>
+            <a class="btn secondary" href="https://wa.me/79006161616" target="_blank" rel="noopener" data-event="messenger_click" data-messenger="whatsapp" data-page-section="contacts">Написать в WhatsApp</a>
+          </div>
+        </div>
+        <p class="note" style="margin-top:14px">Сервис никогда не запрашивает пароли, PIN-коды и данные аккаунта устройства.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="footer-title">ООО «Пиксель Фикс»</div>
+      <p>Ремонт смартфонов, планшетов и ноутбуков с 2021 года. Две точки приёма, мастерская на шесть инженеров.<br>
+      614 118, г. Новоозёрск, пр. Связистов, д. 16<br>
+      <a href="tel:+79006161616" data-event="contact_click" data-contact-type="phone" data-page-section="footer">+7 (900) 616-16-16</a><br>
+      <a href="mailto:repair@pixelfix.example" data-event="contact_click" data-contact-type="email" data-page-section="footer">repair@pixelfix.example</a></p>
+    </div>
+    <div>
+      <div class="footer-title">Страницы</div>
+      <ul>
+        <li><a href="prices.html">Цены на ремонт</a></li>
+        <li><a href="status.html">Статус ремонта</a></li>
+        <li><a href="courier.html">Вызов курьера</a></li>
+        <li><a href="privacy.html">Политика конфиденциальности</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-title">Мы в соцсетях</div>
+      <div class="social">
+        <a href="https://t.me/pixelfix_example" target="_blank" rel="noopener" aria-label="Telegram" data-event="social_click" data-network="telegram" data-page-section="footer">TG</a>
+        <a href="https://vk.com/pixelfix_example" target="_blank" rel="noopener" aria-label="ВКонтакте" data-event="social_click" data-network="vk" data-page-section="footer">VK</a>
+        <a href="https://youtube.com/@pixelfix_example" target="_blank" rel="noopener" aria-label="YouTube" data-event="social_click" data-network="youtube" data-page-section="footer">YT</a>
+      </div>
+      <p style="margin-top:12px">Гарантия на работы и детали 6 месяцев.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

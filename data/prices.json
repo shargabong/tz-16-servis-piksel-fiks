@@ -1,0 +1,24 @@
+{
+  "updated": "2026-10-20",
+  "note": "Цены действуют по акции «Замена батареи −30 %» до 30 ноября 2026 года. Диагностика бесплатная. Гарантия на работы и детали 6 месяцев.",
+  "repairs": {
+    "screen": "Замена экрана",
+    "battery": "Замена батареи",
+    "charging": "Разъём зарядки",
+    "water": "Восстановление после воды"
+  },
+  "models": [
+    { "brand": "Apple", "model": "iPhone 13", "prices": { "screen": 18900, "battery": 4900, "charging": 2900, "water": 7900 }, "parts": { "screen": "оригинал", "battery": "оригинал", "charging": "совместимая деталь", "water": "совместимая деталь" } },
+    { "brand": "Apple", "model": "iPhone 14", "prices": { "screen": 21900, "battery": 5400, "charging": 3200, "water": 8900 }, "parts": { "screen": "оригинал", "battery": "оригинал", "charging": "совместимая деталь", "water": "совместимая деталь" } },
+    { "brand": "Apple", "model": "iPhone 15", "prices": { "screen": 24900, "battery": 5900, "charging": 3500, "water": 9900 }, "parts": { "screen": "оригинал", "battery": "оригинал", "charging": "совместимая деталь", "water": "совместимая деталь" } },
+    { "brand": "Apple", "model": "iPhone SE 3-го поколения", "prices": { "screen": 9900, "battery": 2900, "charging": 1900, "water": 5500 }, "parts": { "screen": "оригинал", "battery": "оригинал", "charging": "совместимая деталь", "water": "совместимая деталь" } },
+    { "brand": "Samsung", "model": "Galaxy A14", "prices": { "screen": 6900, "battery": 2400, "charging": 1900, "water": 3900 }, "parts": { "screen": "совместимая деталь", "battery": "совместимая деталь", "charging": "совместимая деталь", "water": "совместимая деталь" } },
+    { "brand": "Samsung", "model": "Galaxy A54", "prices": { "screen": 11900, "battery": 3400, "charging": 2400, "water": 4900 }, "parts": { "screen": "оригинал", "battery": "оригинал", "charging": "совместимая деталь", "water": "совместимая деталь" } },
+    { "brand": "Samsung", "model": "Galaxy S23", "prices": { "screen": 19900, "battery": 4900, "charging": 2900, "water": 7900 }, "parts": { "screen": "оригинал", "battery": "оригинал", "charging": "совместимая деталь", "water": "совместимая деталь" } },
+    { "brand": "Samsung", "model": "Galaxy S24", "prices": { "screen": 22900, "battery": 5400, "charging": 3200, "water": 8900 }, "parts": { "screen": "оригинал", "battery": "оригинал", "charging": "совместимая деталь", "water": "совместимая деталь" } },
+    { "brand": "Xiaomi", "model": "Redmi 13C", "prices": { "screen": 5900, "battery": 2200, "charging": 1600, "water": 3500 }, "parts": { "screen": "совместимая деталь", "battery": "совместимая деталь", "charging": "совместимая деталь", "water": "совместимая деталь" } },
+    { "brand": "Xiaomi", "model": "Redmi Note 12", "prices": { "screen": 7900, "battery": 2600, "charging": 1900, "water": 4200 }, "parts": { "screen": "совместимая деталь", "battery": "совместимая деталь", "charging": "совместимая деталь", "water": "совместимая деталь" } },
+    { "brand": "Xiaomi", "model": "Redmi Note 13", "prices": { "screen": 8900, "battery": 2900, "charging": 2100, "water": 4500 }, "parts": { "screen": "совместимая деталь", "battery": "совместимая деталь", "charging": "совместимая деталь", "water": "совместимая деталь" } },
+    { "brand": "Xiaomi", "model": "Xiaomi 13T", "prices": { "screen": 14900, "battery": 3900, "charging": 2600, "water": 5900 }, "parts": { "screen": "оригинал", "battery": "оригинал", "charging": "совместимая деталь", "water": "совместимая деталь" } }
+  ]
+}
