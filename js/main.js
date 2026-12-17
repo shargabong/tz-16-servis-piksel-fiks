@@ -2,7 +2,7 @@
 
 /* Логика страниц: прайс, статус, курьер, форма заявки. */
 
-var LEAD_ENDPOINT = '';
+var LEAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxIeur8_LsfnE7kJYXK5L0sIob7GUuqodgaZT3YqgEyCAYcQ0BzyqmDQNtpcqDwUeeMaw/exec';
 
 function money(value) {
   return new Intl.NumberFormat('ru-RU').format(value) + ' ₽';
