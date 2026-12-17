@@ -11,7 +11,9 @@
 | 3 | click | авто | встроенное измерение тега | link_url `https://t.me/pixelfix_example`, outbound `true` |
 | 4 | file_download | авто | встроенное измерение тега | file_name `battery-guide.pdf`, file_extension `pdf` |
 | 5 | form_start | авто | встроенное измерение тега | form_id `lead-form` |
-| 6 | form_submit | авто | встроенное измерение тега | form_id `lead-form` |
+| 6 | form_submit | своё | `js/main.js`, вручную после ответа приёмника `ok: true`, потому что автоматическое измерение не видит отправку через fetch | form_id `lead-form` |
+
+Остальные пять автоматических событий (`page_view`, `scroll`, `click`, `file_download`, `form_start`) приходят от расширенной статистики Google без кода. Единственное исключение — `form_submit`: форма отправляется запросом `fetch` без перезагрузки страницы, поэтому событие отправляется из кода сразу после успешного ответа приёмника и перед `generate_lead`.
 | 7 | generate_lead | своё | `js/main.js`, обработчик отправки формы, после ответа приёмника `{"ok": true}` | lead_issue `battery`, lead_brand `Xiaomi`, lead_source `instagram` |
 | 8 | cta_click | своё | `js/analytics.js`, делегированный клик по `[data-event="cta_click"]` | button_name `hero_price`, page_section `hero` |
 | 9 | brand_filter | своё | `js/analytics.js`, обработчик `#brand-filter` и ссылки брендов на главной | brand `Apple` |

@@ -192,6 +192,9 @@ function initLeadForm() {
       .then(function (result) {
         button.disabled = false;
         if (result && result.ok) {
+          // Автоматическое измерение не видит отправку через fetch, поэтому
+          // событие form_submit отправляем вручную перед generate_lead.
+          window.pfTrack('form_submit', { form_id: 'lead-form' });
           window.pfTrack('generate_lead', {
             lead_issue: payload.get('issue') || 'other',
             lead_brand: (payload.get('device_model') || '').split(' ')[0],
