@@ -12,7 +12,7 @@
 | Сайт на Vercel | https://tz-16-servis-piksel-fiks.vercel.app |
 | Описание работы | https://github.com/shargabong/tz-16-servis-piksel-fiks/blob/main/docs/report.md |
 | Презентация | `presentation/zashchita.pptx` в репозитории проекта |
-| Таблица заявок (доступ на просмотр) | ссылку на Google Таблицу вставить перед сдачей |
+| Таблица заявок (доступ на просмотр) | https://docs.google.com/spreadsheets/d/1a_8bE8yNAUEv_LVF7xW1KE6zA-rwzPtjSq_VrvoXBSE/edit?usp=sharing |
 | Дашборд | сводная таблица на листе «Дашборд» в той же Google Таблице |
 | Reel с автоответом | не создан: нет доступа к Instagram и ManyChat, сданы макет поста и схема автоматизации |
 
